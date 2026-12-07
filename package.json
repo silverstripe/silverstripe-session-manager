@@ -30,8 +30,9 @@
     "redux": "^5.0.1"
   },
   "devDependencies": {
+    "@babel/core": "^7.23.9",
     "@babel/runtime": "^7.20.1",
-    "@silverstripe/eslint-config": "^2",
+    "@silverstripe/eslint-config": "^2.1.0",
     "@silverstripe/webpack-config": "^3",
     "@testing-library/dom": "^10.4.0",
     "@testing-library/react": "^16.1.0",
