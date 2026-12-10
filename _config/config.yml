@@ -13,6 +13,8 @@ SilverStripe\Admin\LeftAndMain:
     - 'silverstripe/session-manager: client/dist/js/bundle.js'
   extra_requirements_css:
     - 'silverstripe/session-manager: client/dist/styles/bundle.css'
+  extra_requirements_i18n:
+    - 'silverstripe/session-manager: client/lang'
 ---
 Name: session-manager-log-in-handler
 After: '#coreauthentication'
